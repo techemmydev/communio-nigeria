@@ -1,4 +1,6 @@
-import { BookOpen, Facebook, Instagram, Linkedin } from "lucide-react";
+import { BookOpen } from "lucide-react";
+import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
+
 export default function Footer() {
   return (
     <footer className="bg-[#0b2e20] text-white">
@@ -41,21 +43,21 @@ export default function Footer() {
               href="#"
               className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"
             >
-              <Facebook size={17} />
+              <FaFacebook size={17} />
             </a>
             <a
               aria-label="Instagram"
               href="#"
               className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"
             >
-              <Instagram size={17} />
+              <FaInstagram size={17} />
             </a>
             <a
               aria-label="LinkedIn"
               href="#"
               className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"
             >
-              <Linkedin size={17} />
+              <FaLinkedin size={17} />
             </a>
           </div>
         </div>

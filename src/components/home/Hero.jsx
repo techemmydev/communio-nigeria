@@ -8,7 +8,7 @@ export default function Hero() {
     >
       <div className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(9,42,27,.96)_0%,rgba(9,42,27,.83)_45%,rgba(9,42,27,.20)_100%)]" />
       <img
-        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=90"
+        src="https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpkOWEwNWY3OWIwZmNkMGFkOjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAzMzFjZjcwMzM2ODowMDA2NjFlMzA2ZGM1ZGRmEAIYASIKaW1hZ2UvanBlZw=="
         alt="Students gathered on a university campus"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       />

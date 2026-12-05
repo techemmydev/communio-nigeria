@@ -1,6 +1,6 @@
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { seminaries } from "../../data/homeData";
-
+// import NigeriaMap from "../home/NigeriaMap";
 export default function SeminarySection() {
   return (
     <section id="community" className="mx-auto max-w-7xl px-5 py-20 lg:px-8">
@@ -47,6 +47,8 @@ export default function SeminarySection() {
           ))}
         </div>
       </div>
+      {/* NEW: Nigeria map on a light green background */}
+      <div className="mt-14">{/* <NigeriaMap /> */}</div>
     </section>
   );
 }
