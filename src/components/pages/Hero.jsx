@@ -29,13 +29,13 @@ export default function Hero() {
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a
-              href="#join"
+              href="/Register"
               className="inline-flex items-center gap-2 rounded-full bg-[#e7c66f] px-6 py-3.5 text-sm font-bold text-[#123d2a] transition hover:bg-amber-300"
             >
               Join the Network <ArrowRight size={17} />
             </a>
             <a
-              href="#about"
+              href="#community"
               className="rounded-full border border-white/50 px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-white/10"
             >
               Learn More

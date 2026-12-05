@@ -5,7 +5,7 @@ const iconMap = { users: Users, book: BookOpen, calendar: CalendarDays };
 export default function FeatureCards() {
   return (
     <section
-      id="about"
+      // id="about"
       className="relative z-10 mx-auto -mt-8 grid max-w-7xl gap-4 px-5 sm:grid-cols-3 lg:px-8"
     >
       {features.map((feature) => {

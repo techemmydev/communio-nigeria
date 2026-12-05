@@ -15,7 +15,7 @@ export default function EventsSection() {
             </h2>
           </div>
           <a
-            href="#join"
+            href="/Login"
             className="inline-flex items-center gap-2 text-sm font-semibold text-emerald-900"
           >
             View all events <ArrowRight size={16} />

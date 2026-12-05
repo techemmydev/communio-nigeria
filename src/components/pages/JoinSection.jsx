@@ -1,5 +1,5 @@
 import { ArrowRight, Cross } from "lucide-react";
-import NigeriaMap from "../home/NigeriaMap";
+import NigeriaMap from "./NigeriaMap.jsx";
 export default function JoinSection() {
   return (
     <section id="join" className="px-5 py-16 lg:px-8">
@@ -17,7 +17,7 @@ export default function JoinSection() {
           </p>
         </div>
         <a
-          href="mailto:hello@communionigeria.org"
+          href="/Login"
           className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#e7c66f] px-6 py-3.5 text-sm font-bold text-[#123d2a] hover:bg-amber-300"
         >
           Get started <ArrowRight size={17} />

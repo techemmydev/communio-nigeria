@@ -19,7 +19,7 @@ export default function SeminarySection() {
             fellow seminarians and discover communities across Nigeria.
           </p>
           <a
-            href="#join"
+            href="/Login"
             className="mt-7 inline-flex items-center gap-2 font-semibold text-emerald-900 hover:text-emerald-700"
           >
             Explore the community <ArrowUpRight size={18} />
